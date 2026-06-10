@@ -1,0 +1,16 @@
+{
+  "name": "xixin-health",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Xixin Health full-stack health checkup management platform",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "start": "npm --prefix backend run start",
+    "test": "npm --prefix backend run test",
+    "lint": "npm --prefix frontend run lint",
+    "check": "npm run build && npm run lint && npm run test"
+  }
+}
